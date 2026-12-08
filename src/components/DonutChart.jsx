@@ -43,20 +43,22 @@ export default function DonutChart() {
       if (cached) {
         const { orders: o, products: p, categoriesMap: c, timestamp } = JSON.parse(cached);
         if (Date.now() - timestamp < CACHE_TTL) {
+          // loads cached/initial data on mount
+          // eslint-disable-next-line react-hooks/set-state-in-effect
           setOrders(o || []);
           setProducts(p || []);
           setCategoriesMap(c || {});
           setCoreLoading(false);
         }
       }
-    } catch (e) {}
+    } catch { /* ignore */ }
 
     const updateCache = (partial) => {
       try {
         const prevRaw = sessionStorage.getItem(CACHE_KEY);
         const prev = prevRaw ? JSON.parse(prevRaw) : {};
         sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ...prev, ...partial, timestamp: Date.now() }));
-      } catch (e) {}
+      } catch { /* ignore */ }
     };
 
     // 2) orders و products هما الأساس — أول ما الاتنين يوصلوا نوقف اللودينج

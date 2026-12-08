@@ -156,7 +156,7 @@ const fetchAllStats = useCallback(async () => {
       if (page >= lastPageFromApi || list.length === 0) break;
       page += 1;
     }
-  } catch (err) {
+  } catch {
     // نسيب الأرقام اللي اتجمعت لحد دلوقتي زي ما هي
   } finally {
     setStatsLoading(false);

@@ -122,6 +122,8 @@ export default function CustomRequestOrdersPage() {
   // endpoint for offer orders yet (only customRequest/cancel/{id} exists,
   // and that's doctor_token-only). Kept visually disabled/local so nothing
   // silently 401s in production.
+  // TODO: not used by any button yet
+  // eslint-disable-next-line no-unused-vars
   const handleLocalCancel = (order) => {
     setOrders((prev) =>
       prev.map((o) =>
@@ -152,7 +154,7 @@ export default function CustomRequestOrdersPage() {
       navigate(`/requests/order-details/${id}`, {
         state: { order: fresh ?? order },
       });
-    } catch (err) {
+    } catch {
       // Fall back to whatever we already have in the row rather than
       // blocking navigation entirely
       navigate(`/requests/order-details/${id}`, { state: { order } });

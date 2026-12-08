@@ -1,7 +1,6 @@
 // src/pages/CustomRequestOffersPage.jsx
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { toast } from 'react-toastify';
 import { getSupplierOffers, getErrorMessage } from '../apis/requests';
 
 const STATUS_CLASS = {

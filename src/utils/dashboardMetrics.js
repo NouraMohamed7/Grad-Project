@@ -216,7 +216,7 @@ export const buildWeeklyOrderSeries = (orders) => {
   return buckets.reverse();
 };
 
-export const buildCategorySeries = ({ orders = [], products = [], categoriesMap = {} } = {}) => {
+export const buildCategorySeries = ({ orders = [], categoriesMap = {} } = {}) => {
   const buckets = new Map();
   const addBucket = (name, revenue, units = 1) => {
     const existing = buckets.get(name) || { name, revenue: 0, units: 0, color: '#3b82f6' };

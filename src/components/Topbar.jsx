@@ -1,6 +1,6 @@
 // src/components/Topbar.jsx
 import React from 'react';
-import { useNavigate, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 
 const pageTitles = {
   '/home':      'Dashboard',
@@ -14,9 +14,10 @@ const pageTitles = {
 };
 
 export default function Topbar({ onMenuToggle }) {
-  const navigate = useNavigate();
   const location = useLocation();
 
+  // TODO: the page title is computed but not shown in the topbar yet
+  // eslint-disable-next-line no-unused-vars
   const currentTitle = Object.entries(pageTitles).find(([path]) => location.pathname.startsWith(path))?.[1] || 'Dashboard';
 
   return (

@@ -53,11 +53,13 @@ export default function SalesChart() {
       if (cached) {
         const { data, timestamp } = JSON.parse(cached);
         if (Date.now() - timestamp < CACHE_TTL) {
+          // loads cached/initial data on mount
+          // eslint-disable-next-line react-hooks/set-state-in-effect
           setOrders(data || []);
           setLoading(false);
         }
       }
-    } catch (e) {}
+    } catch { /* ignore */ }
 
     // 2) هات البيانات الجديدة في الخلفية (تحدّث الشارت لما توصل، من غير ما ترجّع Loading تاني)
     getSupplierOrders()
@@ -67,7 +69,7 @@ export default function SalesChart() {
         setOrders(nextOrders);
         try {
           sessionStorage.setItem(CACHE_KEY, JSON.stringify({ data: nextOrders, timestamp: Date.now() }));
-        } catch (e) {}
+        } catch { /* ignore */ }
       })
       .catch((error) => {
         console.error('SalesChart load error:', error);

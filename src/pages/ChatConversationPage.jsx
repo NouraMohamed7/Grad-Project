@@ -66,7 +66,7 @@ export default function ChatConversationPage() {
   // عشان لو محادثة جديدة اتعملت أثناء إرسال أول رسالة، أو لو رجعنا نلاقيها لوحدنا، تتحدث هنا
   const [activeConversationId, setActiveConversationId] = useState(conversationId || null);
 
-  const [convoInfo, setConvoInfo] = useState({
+  const [convoInfo] = useState({
     doctorName: userName || "Doctor",
     doctorInitials: userName
       ? userName

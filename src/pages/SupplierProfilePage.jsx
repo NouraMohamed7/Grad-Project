@@ -25,7 +25,7 @@ function formatDate(isoString) {
       month: 'long',
       day: 'numeric',
     });
-  } catch (e) {
+  } catch {
     return isoString;
   }
 }
@@ -61,6 +61,8 @@ export default function SupplierProfilePage() {
   }
 
   useEffect(() => {
+    // loads cached/initial data on mount
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     loadProfile();
   }, []);
 

@@ -99,7 +99,7 @@ export default function Register() {
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) newErrors.email = "Please enter a valid email address.";
 
     if (!phone.trim()) newErrors.phone = "Phone number is required.";
-    else if (!/^\+?[0-9\s\-]{7,15}$/.test(phone.replace(/\s/g, ""))) newErrors.phone = "Please enter a valid phone number.";
+    else if (!/^\+?[0-9\s-]{7,15}$/.test(phone.replace(/\s/g, ""))) newErrors.phone = "Please enter a valid phone number.";
 
     if (!nationalId.trim()) newErrors.national_id = "National ID is required.";
     else if (!/^\d{14}$/.test(nationalId.trim())) newErrors.national_id = "National ID must be exactly 14 digits.";

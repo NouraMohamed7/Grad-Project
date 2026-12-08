@@ -29,7 +29,7 @@ export async function getSupplierProfile() {
   let payload = null;
   try {
     payload = await response.json();
-  } catch (e) {
+  } catch {
     payload = null;
   }
 

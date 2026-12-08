@@ -33,11 +33,13 @@ export default function StatCards() {
       if (cached) {
         const { data, timestamp } = JSON.parse(cached);
         if (Date.now() - timestamp < CACHE_TTL) {
+          // loads cached/initial data on mount
+          // eslint-disable-next-line react-hooks/set-state-in-effect
           setStats(data);
           setLoading({ orders: false, products: false, offers: false });
         }
       }
-    } catch (e) {
+    } catch {
       // تجاهل أي خطأ في قراءة الكاش
     }
 
@@ -47,7 +49,7 @@ export default function StatCards() {
           CACHE_KEY,
           JSON.stringify({ data: newStats, timestamp: Date.now() })
         );
-      } catch (e) {
+      } catch {
         // تجاهل أي خطأ في الكتابة
       }
     };
