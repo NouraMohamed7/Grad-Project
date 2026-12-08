@@ -62,7 +62,7 @@ export default function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
 
-          <Route element={<DashboardLayout />}>
+          <Route element={<PrivateRoute><DashboardLayout /></PrivateRoute>}>
             <Route path="/home" element={<DashboardPage />} />
             <Route path="/analytics" element={<AnalyticsPage />} />
 
