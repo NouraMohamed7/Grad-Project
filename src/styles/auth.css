@@ -623,3 +623,45 @@
     padding: 0 12px 40px;
   }
 }
+/* ─── Layout without Bootstrap ─────────────────────────────────────────────
+   The register page markup uses Bootstrap utility and grid classes
+   (d-flex, justify-content-between, row, col-md-6, col-12), but the project
+   never loads Bootstrap's CSS, so those classes did nothing: the navbar links
+   ran into the logo and every form field took the full width. These rules give
+   the same markup a working layout without pulling in Bootstrap. */
+.med-navbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+}
+
+.med-navbar > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.register-form-container .row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.register-form-container .col-md-6,
+.register-form-container .col-12 {
+  min-width: 0;
+}
+
+.register-form-container .col-12 {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 768px) {
+  .register-form-container .row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
