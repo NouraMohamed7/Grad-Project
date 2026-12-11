@@ -26,8 +26,8 @@ The app talks to a separate hosted REST API; the base URL is set in `src/apis`.
 ## Run locally
 
 ```bash
-git clone https://github.com/NouraMohamed7/Grad-Project.git
-cd Grad-Project
+git clone https://github.com/NouraMohamed7/medconnect-dashboard.git
+cd medconnect-dashboard
 npm install
 npm run dev
 ```
