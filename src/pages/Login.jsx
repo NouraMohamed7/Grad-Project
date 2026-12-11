@@ -330,8 +330,6 @@ export default function Login() {
               )}
             </button>
 
-            <div className="divider-or mb-3">or continue with</div>
-
             <p className="footer-text">
               New to MedSupply Pro?{' '}
               <Link to="/register">Create an account</Link>
