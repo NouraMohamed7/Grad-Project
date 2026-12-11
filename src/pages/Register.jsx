@@ -241,9 +241,7 @@ export default function Register() {
           MedSupply <span style={{ color: "var(--primary)" }}>Pro</span>
         </Link>
         <div className="d-flex align-items-center gap-4">
-          <a href="#" className="nav-link">Home</a>
-          <a href="#" className="nav-link">Products</a>
-          <a href="#" className="nav-link">Support</a>
+          <Link to="/" className="nav-link">Home</Link>
           <Link to="/login" className="btn-primary-med btn">Login</Link>
         </div>
       </nav>
