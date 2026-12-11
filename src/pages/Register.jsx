@@ -238,7 +238,7 @@ export default function Register() {
               <path d="M20 6h-2.18c.07-.44.18-.88.18-1.36C18 2.53 15.48 1 12 1S6 2.53 6 4.64C6 5.12 6.11 5.56 6.18 6H4C2.9 6 2 6.9 2 8v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zm-8-3c2.07 0 4 .96 4 1.64C16 5.44 14.07 6 12 6S8 5.44 8 4.64C8 3.96 9.93 3 12 3zM13 15v3h-2v-3H8v-2h3v-3h2v3h3v2h-3z" />
             </svg>
           </div>
-          MedSupply <span style={{ color: "var(--primary)" }}>Pro</span>
+          <span>Med<span style={{ color: "var(--primary)" }}>Connect</span></span>
         </Link>
         <div className="d-flex align-items-center gap-4">
           <Link to="/" className="nav-link">Home</Link>
@@ -616,7 +616,7 @@ export default function Register() {
       </div>
 
       <footer className="page-footer">
-        <span>© {new Date().getFullYear()} MedSupply Pro. Trusted Medical Supply Management.</span>
+        <span>© {new Date().getFullYear()} MedConnect. Trusted Medical Supply Management.</span>
       </footer>
 
       <ToastContainer position="top-right" autoClose={3000} />

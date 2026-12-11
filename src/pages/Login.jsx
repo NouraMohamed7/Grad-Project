@@ -199,7 +199,7 @@ export default function Login() {
                 <path d="M20 6h-2.18c.07-.44.18-.88.18-1.36C18 2.53 15.48 1 12 1S6 2.53 6 4.64C6 5.12 6.11 5.56 6.18 6H4C2.9 6 2 6.9 2 8v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zm-8-3c2.07 0 4 .96 4 1.64C16 5.44 14.07 6 12 6S8 5.44 8 4.64C8 3.96 9.93 3 12 3zM13 15v3h-2v-3H8v-2h3v-3h2v3h3v2h-3z"/>
               </svg>
             </div>
-            <span className="login-logo-text">MedSupply Pro</span>
+            <span className="login-logo-text">MedConnect</span>
           </div>
 
           <h1 className="login-title">Welcome Back</h1>
@@ -331,7 +331,7 @@ export default function Login() {
             </button>
 
             <p className="footer-text">
-              New to MedSupply Pro?{' '}
+              New to MedConnect?{' '}
               <Link to="/register">Create an account</Link>
             </p>
           </form>
@@ -339,7 +339,7 @@ export default function Login() {
       </div>
 
       <footer className="page-footer">
-        <span>© {new Date().getFullYear()} MedSupply Pro. All rights reserved.</span>
+        <span>© {new Date().getFullYear()} MedConnect. All rights reserved.</span>
       </footer>
     </div>
   );
