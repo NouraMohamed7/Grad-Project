@@ -616,7 +616,7 @@ export default function Register() {
       </div>
 
       <footer className="page-footer">
-        <span>© 2024 MedSupply Pro. Trusted Medical Supply Management.</span>
+        <span>© {new Date().getFullYear()} MedSupply Pro. Trusted Medical Supply Management.</span>
       </footer>
 
       <ToastContainer position="top-right" autoClose={3000} />

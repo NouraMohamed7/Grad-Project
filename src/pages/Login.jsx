@@ -339,7 +339,7 @@ export default function Login() {
       </div>
 
       <footer className="page-footer">
-        <span>© 2024 MedSupply Pro. All rights reserved.</span>
+        <span>© {new Date().getFullYear()} MedSupply Pro. All rights reserved.</span>
       </footer>
     </div>
   );
