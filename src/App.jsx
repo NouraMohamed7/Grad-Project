@@ -22,7 +22,7 @@ import ProductInfoPage from './pages/ProductInfoPage';
 import OrderDetailPage from './pages/OrderDetailPage';
 import ProductRejectionPage from './pages/ProductRejectionPage';
 import OrdersPage from './pages/OrdersPage';
-import { PromosPage, ChatPage, SettingsPage } from './pages/PlaceholderPages';
+import { PromosPage, SettingsPage } from './pages/PlaceholderPages';
 import OpenRequestsPage from './pages/OpenRequestsPage';
 import MakeOfferPage from './pages/MakeOfferPage';
 import CustomRequestsPage from './pages/CustomRequestsPage';

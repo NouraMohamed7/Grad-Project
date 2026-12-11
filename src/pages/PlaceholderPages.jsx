@@ -24,6 +24,4 @@ function PlaceholderPage({ title, icon, description }) {
 }
 
 export function PromosPage()   { return <PlaceholderPage title="Discount & Promos"  icon="bi-percent"     description="Manage discount codes and promotional campaigns." />; }
-export function RequestsPage() { return <PlaceholderPage title="Custom Requests"    icon="bi-tools"       description="Handle custom product and service requests." />; }
-export function ChatPage()     { return <PlaceholderPage title="Chat"               icon="bi-chat-dots"   description="Communicate with customers and your team." />; }
 export function SettingsPage() { return <PlaceholderPage title="Account Settings"   icon="bi-gear"        description="Manage your account and preferences." />; }
