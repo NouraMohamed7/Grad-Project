@@ -7,7 +7,7 @@ import { getSupplierOrders } from '../apis/orders';
 import { getAllProducts } from '../apis/products';
 import { buildCategorySeries, buildMonthlyRevenueSeries, buildWeeklyOrderSeries, getDashboardMetrics } from '../utils/dashboardMetrics';
 
-const fmtK = (v) => `EGP${(v / 1000).toFixed(0)}k`;
+const fmtK = (v) => `EGP ${(v / 1000).toFixed(0)}k`;
 
 const ChartTooltip = ({ active, payload, label }) => {
   if (!active || !payload?.length) return null;
@@ -19,7 +19,7 @@ const ChartTooltip = ({ active, payload, label }) => {
         const isMoney = moneyKeys.includes(p.dataKey);
         return (
           <div key={i} style={{ color: p.color, fontWeight: 600 }}>
-            {p.name}: {isMoney ? `EGP${Number(p.value).toLocaleString()}` : p.value}
+            {p.name}: {isMoney ? `EGP ${Number(p.value).toLocaleString()}` : p.value}
           </div>
         );
       })}
@@ -64,7 +64,7 @@ export default function AnalyticsPage() {
  const kpis = [
   {
     label: 'Total Revenue',
-    value: loading ? '...' : `EGP${metrics.totalRevenue.toLocaleString()}`,
+    value: loading ? '...' : `EGP ${metrics.totalRevenue.toLocaleString()}`,
     change: metrics.totalOrders ? `${((metrics.averageOrderValue / Math.max(1, metrics.totalRevenue || 1)) * 100).toFixed(1)}%` : '0%',
     up: true,
     icon: 'bi-currency-dollar',
@@ -73,7 +73,7 @@ export default function AnalyticsPage() {
   },
   {
     label: 'Total Discount',
-    value: loading ? '...' : `EGP${metrics.totalDiscount.toLocaleString()}`,
+    value: loading ? '...' : `EGP ${metrics.totalDiscount.toLocaleString()}`,
     change: metrics.totalDiscount > 0 ? '+0.0%' : '0%',
     up: metrics.totalDiscount > 0,
     icon: 'bi-graph-up-arrow',
@@ -91,7 +91,7 @@ export default function AnalyticsPage() {
   },
   {
     label: 'Avg Order Value',
-    value: loading ? '...' : `EGP${metrics.averageOrderValue.toLocaleString(undefined, { maximumFractionDigits: 0 })}`,
+    value: loading ? '...' : `EGP ${metrics.averageOrderValue.toLocaleString(undefined, { maximumFractionDigits: 0 })}`,
     change: metrics.averageOrderValue > 0 ? 'Based on successful orders' : 'No orders yet',
     up: metrics.averageOrderValue > 0,
     icon: 'bi-receipt',

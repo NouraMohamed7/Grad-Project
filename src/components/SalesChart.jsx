@@ -30,7 +30,7 @@ const CustomTooltip = ({ active, payload, label }) => {
       }}>
         <div style={{ color: '#6b7280', marginBottom: 2 }}>{label}</div>
         <div style={{ color: '#1a1d23', fontWeight: 700 }}>
-          EGP{payload[0].value.toLocaleString()}
+          EGP {payload[0].value.toLocaleString()}
         </div>
       </div>
     );
