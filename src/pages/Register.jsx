@@ -597,8 +597,7 @@ export default function Register() {
               onBlur={() => markTouched("terms")}
             />
             <label htmlFor="terms">
-              I agree to the <a href="#">Terms of Service</a> and{" "}
-              <a href="#">Privacy Policy</a>.
+              I agree to the Terms of Service and Privacy Policy.
             </label>
           </div>
           <ErrorField msg={touched.terms ? errors.terms : null} />

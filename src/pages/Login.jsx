@@ -255,9 +255,8 @@ export default function Login() {
 
             {/* Password */}
             <div className="mb-3">
-              <div className="d-flex justify-content-between align-items-center mb-1">
+              <div className="mb-1">
                 <label className="form-label-med mb-0">Password</label>
-                <a href="#" className="forgot-link">Forgot Password?</a>
               </div>
               <div className="input-group-med">
                 <span className="input-icon">
@@ -343,9 +342,6 @@ export default function Login() {
 
       <footer className="page-footer">
         <span>© 2024 MedSupply Pro. All rights reserved.</span>
-        <br />
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
       </footer>
     </div>
   );
