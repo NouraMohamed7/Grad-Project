@@ -47,7 +47,7 @@ export default function ProductInfoPage() {
         navigate('/products');
       })
       .finally(() => setLoading(false));
-  }, [id]);
+  }, [id, navigate]);
 
   const statusCfg    = getStatusCfg(product?.status);
   const categoryName =

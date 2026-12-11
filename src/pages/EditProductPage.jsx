@@ -114,7 +114,7 @@ export default function EditProductPage() {
         navigate("/products");
       })
       .finally(() => setPageLoading(false));
-  }, [id]);
+  }, [id, navigate]);
 
   // ── Field change ─────────────────────────────────────────────────────
   const handleChange = (e) => {

@@ -64,7 +64,7 @@ export default function ProductRejectionPage() {
         navigate('/products');
       })
       .finally(() => setLoading(false));
-  }, [id]);
+  }, [id, navigate]);
 
   const handleChange = (e) => {
     const { name, value, type, checked } = e.target;

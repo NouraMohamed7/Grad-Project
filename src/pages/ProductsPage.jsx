@@ -63,6 +63,9 @@ const SortIcon = ({ field, sortField, sortDir }) => {
     : <i className="bi bi-chevron-down prod-sort-active" />;
 };
 
+// القيم المسموح بيها من الباك اند فقط
+const BACKEND_SORTABLE = ["id", "name", "description", "created_at"];
+
 // ── Main ──────────────────────────────────────────────────────────────────────
 export default function ProductsPage() {
   const navigate = useNavigate();
@@ -85,9 +88,6 @@ export default function ProductsPage() {
   // Global stats across ALL products (not just the current page)
   const [stats,        setStats]        = useState({ lowStock: 0, outStock: 0, totalValue: 0 });
   const [statsLoading, setStatsLoading] = useState(true);
-
- // القيم المسموح بيها من الباك اند فقط
-const BACKEND_SORTABLE = ["id", "name", "description", "created_at"];
 
 // ── Fetch (current page only — used for the table) ──────────────────────────
 const fetchProducts = useCallback(async () => {
