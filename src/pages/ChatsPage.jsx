@@ -23,6 +23,7 @@ export default function ChatsPage() {
   const [chats,  setChats]    = useState([]);
   const [loading, setLoading] = useState(true);
   const [error,   setError]   = useState(null);
+  const [reloadKey, setReloadKey] = useState(0);
 
   useEffect(() => {
     const fetchChats = async () => {
@@ -61,7 +62,7 @@ export default function ChatsPage() {
     };
 
     fetchChats();
-  }, []);
+  }, [reloadKey]);
 
   // بندور بالـ ID زي التصميم
   const filtered = chats.filter(c =>
@@ -92,10 +93,8 @@ export default function ChatsPage() {
           </div>
           <div className="ch-table-wrap">
             <div className="ch-empty" style={{ padding: '40px' }}>
-              <div className="spinner-border text-primary" role="status">
-                <span className="visually-hidden">Loading...</span>
-              </div>
-              <p className="mt-3">Loading chats...</p>
+              <div className="ch-spinner" role="status" aria-label="Loading chats" />
+              <p className="ch-loading-text">Loading chats...</p>
             </div>
           </div>
         </div>
@@ -112,14 +111,17 @@ export default function ChatsPage() {
             <h2 className="ch-title">Chats</h2>
           </div>
           <div className="ch-table-wrap">
-            <div className="ch-empty text-danger" style={{ padding: '40px' }}>
-              <i className="bi bi-exclamation-triangle-fill fs-1"></i>
-              <p className="mt-3">{error}</p>
+            <div className="ch-error">
+              <i className="bi bi-exclamation-triangle-fill ch-error-icon" />
+              <div className="ch-error-title">Couldn't load your chats</div>
+              <div className="ch-error-detail">{error}</div>
               <button
-                className="btn btn-primary mt-2"
-                onClick={() => window.location.reload()}
+                type="button"
+                className="ch-retry-btn"
+                onClick={() => setReloadKey((k) => k + 1)}
               >
-                Retry
+                <i className="bi bi-arrow-clockwise" />
+                Try again
               </button>
             </div>
           </div>
